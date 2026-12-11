@@ -97,6 +97,22 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Podbean Agentic Access](https://apis.io/agentic-access/podbean/podbean-agentic-access/)
 
+#### JSON Schema (5)
+
+The data models the API reads and writes.
+
+- [AccessToken](https://apis.io/schemas/podbean/podbean-access-token/)
+- [Episode](https://apis.io/schemas/podbean/podbean-episode/)
+- [EpisodeInput](https://apis.io/schemas/podbean/podbean-episode-input/)
+- [OEmbed](https://apis.io/schemas/podbean/podbean-oembed/)
+- [Podcast](https://apis.io/schemas/podbean/podbean-podcast/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Podbean Context](https://apis.io/jsonld/podbean/podbean-context/)
+
 #### Collections (7)
 
 Postman and Open Collection request collections.
@@ -108,6 +124,23 @@ Postman and Open Collection request collections.
 - [Podbean Analytics File Upload API](https://apis.io/collections/podbean/open-podbean-file-upload-api/)
 - [Podbean Analytics oEmbed API](https://apis.io/collections/podbean/open-podbean-oembed-api/)
 - [Podbean Analytics Podcast API](https://apis.io/collections/podbean/open-podbean-podcast-api/)
+
+#### Overlays (6)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Podbean Analytics Api Phrasing Overlay](https://apis.io/overlays/podbean/podbean-analytics-api-phrasing-overlay/)
+- [Podbean Authentication Api Phrasing Overlay](https://apis.io/overlays/podbean/podbean-authentication-api-phrasing-overlay/)
+- [Podbean Episode Api Phrasing Overlay](https://apis.io/overlays/podbean/podbean-episode-api-phrasing-overlay/)
+- [Podbean File Upload Api Phrasing Overlay](https://apis.io/overlays/podbean/podbean-file-upload-api-phrasing-overlay/)
+- [Podbean O Embed Api Phrasing Overlay](https://apis.io/overlays/podbean/podbean-o-embed-api-phrasing-overlay/)
+- [Podbean Podcast Api Phrasing Overlay](https://apis.io/overlays/podbean/podbean-podcast-api-phrasing-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Podbean API Rules](https://apis.io/rules/podbean/podbean-rules/)
 
 #### Security (2)
 
@@ -146,24 +179,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.podbean.com)
 - [Documentation](https://developers.podbean.com/podbean-api-docs/)
+- [Getting started](https://help.podbean.com/support/solutions/articles/25000004782-quick-start-guide)
 - [Sign up](https://developers.podbean.com/)
+- [Support](https://help.podbean.com)
 - [Blog](https://www.podbean.com/podcast-news)
+- [Privacy policy](https://www.podbean.com/privacy)
 - [GitHub](https://github.com/podbean)
 
 ## API Evangelist rating
 
-**Kin Score 31.3** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 32.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 68.3 |
-| Contract quality | 48.9 |
-| Contract governance | 0.0 |
-| Operational transparency | 10.5 |
+| Contract quality | 54.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 43.9** — agent-ready (gated down from agent-native)
+**Agent readiness 50.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -173,8 +209,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | verified |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -188,8 +224,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.7** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/podbean/](https://apis.io/providers/podbean/).
 
